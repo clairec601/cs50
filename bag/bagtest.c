@@ -130,6 +130,6 @@ void nameprint(FILE* fp, void* item)
 void namedelete(void* item)
 {
   if (item != NULL) {
-    free(item);   
+    free(item);
   }
 }
